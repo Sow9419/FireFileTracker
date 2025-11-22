@@ -1,0 +1,5 @@
+{
+  "name": "Roadmap Tracker - Frontend Next.js",
+  "description": "Tableau de bord interactif pour le suivi de la roadmap technique Frontend (Next.js 15 + Supabase + Genkit).",
+  "requestFramePermissions": []
+}
